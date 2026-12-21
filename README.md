@@ -90,6 +90,11 @@ AUTHOR
 
 Fernando Santagata <nando.santagata@gmail.com>
 
+CREDITS
+=======
+
+Many to zjmarlow for helping support the MacOS.
+
 COPYRIGHT AND LICENSE
 =====================
 
